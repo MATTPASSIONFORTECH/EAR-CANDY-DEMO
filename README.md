@@ -83,7 +83,7 @@ The full project also includes a separate Next.js and Tiptap article editor. It 
 
 ## Testing
 
-The production project uses Node's built-in test runner to check the application from several angles:
+I wrote 600+ automated tests for the production project using Node.js’s built-in test runner. The suite covers key workflows like completing Stripe Checkout, enforcing download limits on purchases, and publishing blog posts. These tests help me catch regressions when I make changes.
 
 - **Server tests** start the server in a temporary environment and exercise it over HTTP.
 - **Interface tests** use jsdom to interact with the site's HTML and admin features.
